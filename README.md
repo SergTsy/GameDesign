@@ -13,6 +13,24 @@
 - [06-research](06-research/) — референси, аналіз конкурентів і фідбек.
 - [AGENTS.md](AGENTS.md) — принципи професійного геймдизайну та самоперевірка.
 
+## Шаблони та чеклісти
+
+- [Шаблон системи](02-systems/system-template.md)
+- [Economy and balance](02-systems/economy.md)
+- [Game feel](02-systems/game-feel.md)
+- [Onboarding](04-ux/onboarding.md)
+- [Accessibility](04-ux/accessibility.md)
+- [Чекліст готовності фічі](05-production/done-checklist.md)
+
+## Скіли для Claude Code
+
+У `.claude/skills/` лежать сторонні скіли (MIT, ліцензія в кожній папці):
+
+- `game-development`: з [claude-code-templates](https://github.com/davila7/claude-code-templates).
+- `game-detail-bar`, `game-asset-pipeline`: з [claude-game-skills](https://github.com/Xyloforge/claude-game-skills). Скрипт `free_sfx.mjs` не включено.
+
+Нові шаблони частково спираються на ці скіли.
+
 ## Статуси документів
 
 - **Draft** — робоча гіпотеза.
